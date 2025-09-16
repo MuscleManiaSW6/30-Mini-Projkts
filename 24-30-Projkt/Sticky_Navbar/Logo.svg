@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="32" viewBox="0 0 240 64" role="img" aria-labelledby="title desc">
+  <title id="title">MyWeb Logo</title>
+  <desc id="desc">Teal circular logo with stylized M/W monogram and bold MyWeb text</desc>
+
+  <!-- Background circle -->
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0ea5a4"></stop>
+      <stop offset="1" stop-color="#028486"></stop>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#g)"></circle>
+
+  <!-- Monogram inside circle -->
+  <path d="M16 44 L22 20 L32 36 L42 20 L48 44" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Company text -->
+  <text x="72" y="40" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#222" font-weight="bold">
+    MyWeb
+  </text>
+</svg>
